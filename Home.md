@@ -3,6 +3,5 @@
 ### [3주차 보고서](https://github.com/talyer/HyeonJun_embedded-system/wiki/3%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 ### [4주차 보고서](https://github.com/talyer/HyeonJun_embedded-system/wiki/4%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 ### [5주차 보고서](https://github.com/talyer/HyeonJun_embedded-system/wiki/5%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
-### [6주차 보고서](url)
 ### [7주차 보고서](https://github.com/talyer/HyeonJun_embedded-system/wiki/7%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 ### [8주차 보고서](https://github.com/talyer/HyeonJun_embedded-system/wiki/8%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
