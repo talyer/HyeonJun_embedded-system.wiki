@@ -7,6 +7,6 @@
 ### [7주차 보고서](https://github.com/talyer/HyeonJun_embedded-system/wiki/7%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 ### [8주차 보고서](https://github.com/talyer/HyeonJun_embedded-system/wiki/8%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 ---
-# 개별프로젝트 
+# 개별 프로젝트 
 
 ### [프로젝트](https://github.com/talyer/HyeonJun_embedded-system/wiki/%EA%B0%9C%EB%B3%84-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
